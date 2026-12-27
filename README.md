@@ -14,8 +14,7 @@
 
 ```javascript
 const dev = {
-    role: "Fullstack Vibe Coder",
-    job: "Jira Developer",
+    job: "Atlassian Administrator & Developer",
     code: ["JavaScript", "Python", "React"],
     tools: ["Docker", "GCP", "Linux"],
   
